@@ -15,8 +15,7 @@ Grupa ma charakter edukacyjny i społecznościowy.
   * Każde ogłoszenie musi zawierać nazwę stanowiska, miejsce wykonywania pracy (miasto lub zdalnie), akceptowalne formy umowy i wymagania, które musi spełnić kandydat.
   * Każde ogłoszenie musi zawierać widełki płacowe. To znaczy dolną i górną granicę płacy za dany okres rozliczeniowy.
   * W jednym ogłoszeniu (wpisie) może znajdować się wiele ofert pracy. Jednak każda oferta musi spełniać wszystkie wymagania zawarte w tym regulaminie.
-  * Ogłoszenie może zostać zamieszczone ponownie nie częściej niż 1 raz na 30 dni kalendarzowych.
-  * Ogłoszenia nie mogą być podbijane (@up).
+  * Ogłoszenie może zostać podbite (@up) lub zamieszczone ponownie nie częściej niż 1 raz na 30 dni kalendarzowych.
 
 5. Grupa jest apolityczna i areligijna.
 
