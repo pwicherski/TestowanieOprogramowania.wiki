@@ -1,0 +1,25 @@
+# Jak zadawać pytania
+[How To Ask Questions The Smart Way](http://www.catb.org/esr/faqs/smart-questions.html)
+
+# Zakres
+Pytania powinny dotyczyć testowania. W tym przykładowo: narzędzi, technik, konferencji, ludzi itp.
+
+# Kod
+Jeżeli napotkasz problem z którym ma związek napisany przez Ciebie bądź kogoś innego kod, zastosuj się do poniższych instrukcji aby ułatwić grupie rozwiązanie twojego problemu.
+To samo tyczy się wklejania błędów rzucanych na przykład w konsoli.
+
+Zamieszczanie kodu w komentarzach i wpisach na facebooku sprawia, że staje się on mało czytelny.
+
+Do pokazania części kodu polecamy:
+* https://pastebin.com/
+* https://gist.github.com/
+* http://codepad.org/
+* http://pastie.org/
+* http://paste.ubuntu.com/
+* https://jsfiddle.net/
+
+# Zdjęcia
+Zdjęcia łatwiej zamieszczać za pomocą zewnętrznych serwisów takich jak:
+* http://snag.gy/
+* http://pasteboard.co/
+* http://imgur.com/
