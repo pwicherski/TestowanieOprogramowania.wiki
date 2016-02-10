@@ -1,6 +1,7 @@
 # Regulamin grupy
 
 Grupa ma charakter edukacyjny i społecznościowy.
+
 Każdy uczestnik grupy akceptuje regulamin.
 
 1. Grupa ma charakter otwarty.
