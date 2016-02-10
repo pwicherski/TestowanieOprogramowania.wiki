@@ -1,9 +1,8 @@
 # Regulamin grupy
 
 Grupa ma charakter edukacyjny i społecznościowy. 
-Każdy uczestnik grupy akceptuje regulamin.
 
-1. Grupa ma charakter otwarty.
+1. Grupa ma charakter otwarty. Jednak każdy jej członek akceptuje niniejszy regulamin. 
 
 2. Na grupie panuje zasada szacunku względem wszystkich użytkowników.
 * Wszystkie wpisy, komentarze czy też materiały powinny być zamieszczane z poszanowaniem innych osób.
