@@ -3,3 +3,5 @@
 
 Repozytorium grupy [https://www.facebook.com/groups/TestowanieOprogramowania/](https://www.facebook.com/groups/TestowanieOprogramowania/)
 
+
+![Testowanie Oprogramowania](http://i.imgur.com/eAWRLqv.png)
