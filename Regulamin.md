@@ -21,7 +21,7 @@ Grupa ma charakter edukacyjny i społecznościowy.
 
 6. Wrzucane "śmieszne" sytuacje, obrazki, zdjęcia, screeny etc. powinny nieść ze sobą jakąś wartość merytoryczną albo niespotykaną urodę. Większą niż "literówki", przypadkowe "lorem ipsum" czy rozjechane menu. Żeby uatrakcyjnić "śmieszny" wpis można zawrzeć razem z nim jakąś edukującą konkluzję czy przykład narzędzia i jego zastosowania dzięki któremu można by uniknąć danego problemu.
 
-7. Każdy wpis, komentarz, materiał itp. nie spełniające któregokolwiek punktu regulaminu może zostać usunięty przez administratora bez ostrzeżenia.
+7. Każdy wpis, komentarz, materiał itp. nie spełniający któregokolwiek punktu regulaminu może zostać usunięty przez administratora bez ostrzeżenia.
 
 8. Administratorzy nie ponoszą odpowiedzialności za treści publikowane przez użytkowników grupy.
 
