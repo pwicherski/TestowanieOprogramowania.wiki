@@ -9,7 +9,7 @@ Grupa ma charakter edukacyjny i społecznościowy.
 * Jakiekolwiek formy braku szacunku w rozumieniu Standardu Społeczności Facebooka i opinii administratorów mogą skutkować usunięciem materiału i zbanowaniem użytkownika.
 
 3. Dopuszcza się wpisy/materiały komercyjne i reklamowe jeżeli dotyczą testowania.
-  * Ponowne zamieszczanie ogłoszeń z tymi samymi szkoleniami, nawet w zmienionej formie może odbywać się nie częściej niż 1 raz na 30 dni kalendarzowych. Nawet w przypadku usunięcia wcześniejszego materiału.
+  * Ponowne zamieszczanie ogłoszeń/ofert tej samej firmy, nawet w zmienionej formie może odbywać się nie częściej niż 1 raz na 30 dni kalendarzowych. Nawet w przypadku usunięcia wcześniejszego materiału.
 
 4. Dopuszcza się publikację ogłoszeń o pracę.
   * Ogłoszenia muszą być skierowane do testerów.
