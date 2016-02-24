@@ -18,6 +18,7 @@ Grupa ma charakter edukacyjny i społecznościowy.
   * W jednym ogłoszeniu (wpisie) może znajdować się wiele ofert pracy. Jednak każda oferta musi spełniać wszystkie wymagania zawarte w tym regulaminie.
   * Ogłoszenie może zostać podbite (@up) lub zamieszczone ponownie nie częściej niż 1 raz na 30 dni kalendarzowych.
     Nawet w przypadku usunięcia wcześniejszego materiału.
+  * Ogłoszenia nie mogą zawierać dołączonych plików w formie zdjęć lub dokumentów, które zaśmiecają dział "pliki".
 
 5. Grupa jest apolityczna i areligijna.
 
