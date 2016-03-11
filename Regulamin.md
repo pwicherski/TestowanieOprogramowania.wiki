@@ -10,6 +10,7 @@ Grupa ma charakter edukacyjny i społecznościowy.
 
 3. Dopuszcza się wpisy/materiały komercyjne i reklamowe jeżeli dotyczą testowania.
   * Ponowne zamieszczanie ogłoszeń/ofert tej samej firmy, nawet w zmienionej formie może odbywać się nie częściej niż 1 raz na 30 dni kalendarzowych. Nawet w przypadku usunięcia wcześniejszego materiału.
+  * Szkolenia/Warsztaty jak też wszelkie materiały oferowane na sprzedaż powinny zawierać przynajmniej cenę netto.
 
 4. Dopuszcza się publikację ogłoszeń o pracę.
   * Ogłoszenia muszą być skierowane do testerów.
