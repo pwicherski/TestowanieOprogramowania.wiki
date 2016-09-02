@@ -14,12 +14,13 @@ Grupa ma charakter edukacyjny i społecznościowy.
 
 4. Dopuszcza się publikację ogłoszeń o pracę.
   * Ogłoszenia muszą być skierowane do testerów.
+  * Każde ogłoszenie musi zawierać widełki płacowe. To znaczy dolną i górną granicę płacy za dany okres rozliczeniowy po zatrudnieniu w firmie (wynagrodzenie). Z wyszczególnieniem formy umowy, której dotyczy podana stawka.
   * Każde ogłoszenie musi zawierać nazwę stanowiska, miejsce wykonywania pracy (miasto lub zdalnie), akceptowalne formy umowy i wymagania, które musi spełnić kandydat. Jak też przynajmniej ogólny opis przyszłych obowiązków.
-  * Każde ogłoszenie musi zawierać widełki płacowe. To znaczy dolną i górną granicę płacy za dany okres rozliczeniowy po zatrudnieniu w firmie (wynagrodzenie). Z wyszczególnieniem formy umowy, której dotyczy na konkretna stawka.
   * W jednym ogłoszeniu (wpisie) może znajdować się wiele ofert pracy. Jednak każda oferta musi spełniać wszystkie wymagania zawarte w tym regulaminie.
   * Ogłoszenie może zostać podbite (@up), zamieszczone lub zamieszczone ponownie nie częściej niż 1 raz na 30 dni kalendarzowych. Pierwsze podbicie nie może nastąpić wcześniej niż po upłynięciu 30 dni kalendarzowych.
     Nawet w przypadku usunięcia wcześniejszego materiału przez jego autora.
   * Ogłoszenia nie mogą zawierać dołączonych plików w formie zdjęć lub dokumentów, które zaśmiecają dział "pliki".
+  * Opis oferty musi znajdować się w treści wpisu lub na ogólnodostępnej stronie internetowej. Nie może wymagać tworzenia kont, logowania się czy pobierania jakiegokolwiek oprogramowania.
 
 5. Dopuszcza się publikację ogłoszeń o pracę poprzez osoby szukające pracy.
   * Każde ogłoszenie musi zawierać preferowane stanowiska, możliwe miejsca wykonywania pracy (miasta lub zdalnie), akceptowalne formy umowy i jak najdokładniejszy opis doświadczenia. Np. poprzez zamieszczenia linku do profilu z portalu typu: LinkedIn czy XING.
