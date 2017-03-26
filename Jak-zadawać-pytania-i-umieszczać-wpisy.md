@@ -1,3 +1,8 @@
+# Zanim zadasz pytanie na grupie
+- Sprawdź tu: https://goo.gl/f9WQjy
+- Potem tu: https://goo.gl/acg1hT
+- I na koniec jeszcze tu: https://goo.gl/qXXHvz
+
 # Jak zadawać pytania
 [How To Ask Questions The Smart Way](http://www.catb.org/esr/faqs/smart-questions.html)
 
