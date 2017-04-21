@@ -21,6 +21,7 @@ Grupa ma charakter edukacyjny i społecznościowy.
     Nawet w przypadku usunięcia wcześniejszego materiału przez jego autora.
   * Ogłoszenia nie mogą zawierać dołączonych plików w formie zdjęć lub dokumentów, które zaśmiecają dział "pliki".
   * Opis oferty musi znajdować się w treści wpisu lub na ogólnodostępnej stronie internetowej. Nie może wymagać tworzenia kont, logowania się czy pobierania jakiegokolwiek oprogramowania.
+  * Przy zwiększeniu się liczby ogłoszeń na grupie, ogłoszenia starsze niż 7 dni mogą mieć wyłączoną możliwość komentowania.
 
 5. Dopuszcza się publikację ogłoszeń o pracę poprzez osoby szukające pracy.
   * Każde ogłoszenie musi zawierać preferowane stanowiska, możliwe miejsca wykonywania pracy (miasta lub zdalnie), akceptowalne formy umowy i jak najdokładniejszy opis doświadczenia. Np. poprzez zamieszczenia linku do profilu z portalu typu: LinkedIn czy XING.
@@ -38,6 +39,8 @@ Grupa ma charakter edukacyjny i społecznościowy.
 
 10. Administratorzy zastrzegają sobie prawo do zmiany regulaminu bez wcześniejszej informacji.
 
-11. W sprawach nieuregulowanych w niniejszym regulaminie, zastosowanie znajdują obowiązujące przepisy prawa polskiego jak też regulamin i zasady obowiązujące na Facebooku
+11. Administratorzy zastrzegają sobie prawo do podejmowania działań nieopisanych w regulaminie z poszanowaniem punktu 12 regulaminu.
+
+12. W sprawach nieuregulowanych w niniejszym regulaminie, zastosowanie znajdują obowiązujące przepisy prawa polskiego jak też regulamin i zasady obowiązujące na Facebooku
   * https://www.facebook.com/policies/
   * https://www.facebook.com/communitystandards
