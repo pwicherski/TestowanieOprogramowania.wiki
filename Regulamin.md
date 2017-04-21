@@ -19,12 +19,12 @@ Grupa ma charakter edukacyjny i społecznościowy.
   * W jednym ogłoszeniu (wpisie) może znajdować się wiele ofert pracy. Jednak każda oferta musi spełniać wszystkie wymagania zawarte w tym regulaminie.
   * Ogłoszenie może zostać podbite (@up), zamieszczone lub zamieszczone ponownie nie częściej niż 1 raz na 30 dni kalendarzowych. Pierwsze podbicie nie może nastąpić wcześniej niż po upłynięciu 30 dni kalendarzowych.
     Nawet w przypadku usunięcia wcześniejszego materiału przez jego autora.
-  * Oferty różniące się jedynie nic nieznaczącymi detalami mogą zostać niedopuszczone do publikacji.
-  * Oferty różniące się stopniem stanowiska (przykładowo junior/regular/senior) mogą zostać niedopuszczone do publikacji.
   * Zabronione jest dokonywanie sztucznego podbijania wpisów poprzez odświeżanie dyskusji starszej niż 5 dni kalendarzowych.
   * Ogłoszenia nie mogą zawierać dołączonych plików w formie zdjęć lub dokumentów, które zaśmiecają dział "pliki".
   * Opis oferty musi znajdować się w treści wpisu lub na ogólnodostępnej stronie internetowej. Nie może wymagać tworzenia kont, logowania się czy pobierania jakiegokolwiek oprogramowania.
   * Przy zwiększeniu się liczby ogłoszeń na grupie, ogłoszenia starsze niż 7 dni kalendarzowych mogą mieć wyłączoną możliwość komentowania.
+  * Oferty różniące się jedynie nic nieznaczącymi detalami mogą zostać niedopuszczone do publikacji.
+  * Oferty różniące się stopniem stanowiska (przykładowo junior/regular/senior) mogą zostać niedopuszczone do publikacji.
 
 5. Dopuszcza się publikację ogłoszeń o pracę poprzez osoby szukające pracy.
   * Każde ogłoszenie musi zawierać preferowane stanowiska, możliwe miejsca wykonywania pracy (miasta lub zdalnie), akceptowalne formy umowy i jak najdokładniejszy opis doświadczenia. Np. poprzez zamieszczenia linku do profilu z portalu typu: LinkedIn czy XING.
