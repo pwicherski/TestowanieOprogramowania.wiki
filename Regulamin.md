@@ -25,6 +25,7 @@ Grupa ma charakter edukacyjny i społecznościowy.
   * Przy zwiększeniu się liczby ogłoszeń na grupie, ogłoszenia starsze niż 7 dni kalendarzowych mogą mieć wyłączoną możliwość komentowania.
   * Oferty różniące się jedynie nic nieznaczącymi detalami mogą zostać niedopuszczone do publikacji.
   * Oferty różniące się stopniem stanowiska (przykładowo junior/regular/senior) mogą zostać niedopuszczone do publikacji.
+  * Oferty publikowane w komentarzach mogą zostać usunięte.
 
 5. Dopuszcza się publikację ogłoszeń o pracę poprzez osoby szukające pracy.
   * Każde ogłoszenie musi zawierać preferowane stanowiska, możliwe miejsca wykonywania pracy (miasta lub zdalnie), akceptowalne formy umowy i jak najdokładniejszy opis doświadczenia. Np. poprzez zamieszczenia linku do profilu z portalu typu: LinkedIn czy XING.
@@ -36,7 +37,7 @@ Grupa ma charakter edukacyjny i społecznościowy.
 
 7. Wrzucane "śmieszne" sytuacje, obrazki, zdjęcia, screeny etc. powinny nieść ze sobą jakąś wartość merytoryczną albo niespotykaną urodę. Większą niż "literówki", przypadkowe "lorem ipsum" czy rozjechane menu. Żeby uatrakcyjnić "śmieszny" wpis można zawrzeć razem z nim jakąś edukującą konkluzję czy przykład narzędzia i jego zastosowania dzięki któremu można by uniknąć danego problemu.
 
-8. Każdy wpis, komentarz, materiał itp. nie spełniający któregokolwiek punktu regulaminu może zostać usunięty przez administratora bez ostrzeżenia.
+8. Każdy wpis, komentarz, materiał itp. może zostać usunięty przez administratora bez ostrzeżenia. W sytuacji gdy administrator uzna, że usunięcie materiału będzie korzystniejsze dla grupy niż jego pozostawienie.
 
 9. Administratorzy nie ponoszą odpowiedzialności za treści publikowane przez użytkowników grupy.
 
@@ -46,4 +47,4 @@ Grupa ma charakter edukacyjny i społecznościowy.
 
 12. W sprawach nieuregulowanych w niniejszym regulaminie, zastosowanie znajdują obowiązujące przepisy prawa polskiego jak też regulamin i zasady obowiązujące na Facebooku
   * https://www.facebook.com/policies/
-  * https://www.facebook.com/communitystandards
+  * https://www.facebook.com/communitystandards/
