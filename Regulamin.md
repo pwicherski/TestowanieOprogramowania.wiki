@@ -10,7 +10,7 @@ Grupa ma charakter edukacyjny i społecznościowy.
 
 3. Dopuszcza się wpisy/materiały komercyjne i reklamowe jeżeli dotyczą testowania.
   * Ponowne zamieszczanie ogłoszeń/ofert tej samej firmy/osoby, nawet w zmienionej formie może odbywać się nie częściej niż 1 raz na 30 dni kalendarzowych. Nawet w przypadku usunięcia wcześniejszego materiału. Ogłoszenie może zostać podbite (@up), zamieszczone lub zamieszczone ponownie nie częściej niż 1 raz na 30 dni kalendarzowych. Pierwsze podbicie nie może nastąpić wcześniej niż po upłynięciu 30 dni kalendarzowych.
-  * Szkolenia/Warsztaty jak też wszelkie materiały oferowane na sprzedaż powinny zawierać przynajmniej cenę netto.
+  * Szkolenia/Warsztaty jak też wszelkie materiały oferowane na sprzedaż powinny zawierać cenę netto lub brutto, zakres i lokalizację.
 
 4. Dopuszcza się publikację ogłoszeń o pracę.
   * Ogłoszenia muszą być skierowane do testerów.
