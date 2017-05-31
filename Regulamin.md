@@ -12,7 +12,10 @@ Grupa ma charakter edukacyjny i społecznościowy.
   * Ponowne zamieszczanie ogłoszeń/ofert tej samej firmy/osoby, nawet w zmienionej formie może odbywać się nie częściej niż 1 raz na 30 dni kalendarzowych. Nawet w przypadku usunięcia wcześniejszego materiału. Ogłoszenie może zostać podbite (@up), zamieszczone lub zamieszczone ponownie nie częściej niż 1 raz na 30 dni kalendarzowych. Pierwsze podbicie nie może nastąpić wcześniej niż po upłynięciu 30 dni kalendarzowych.
   * Szkolenia/Warsztaty jak też wszelkie materiały oferowane na sprzedaż powinny zawierać cenę netto lub brutto, zakres i lokalizację.
 
-4. Dopuszcza się publikację ogłoszeń o pracę.
+4. Dopuszcza się publikowanie ankiet związanych z testowaniem.
+  * Wyniki ankiety muszą zostać opublikowane na grupie nie później niż 6 miesięcy od opublikowania ankiety.
+
+5. Dopuszcza się publikację ogłoszeń o pracę.
   * Ogłoszenia muszą być skierowane do testerów.
   * Każde ogłoszenie musi zawierać widełki płacowe. To znaczy dolną i górną granicę płacy za dany okres rozliczeniowy po zatrudnieniu w firmie (wynagrodzenie). Z wyszczególnieniem formy umowy, której dotyczy podana stawka.
   * Każde ogłoszenie musi zawierać nazwę stanowiska, miejsce wykonywania pracy (miasto lub zdalnie), akceptowalne formy umowy i wymagania, które musi spełnić kandydat. Jak też przynajmniej ogólny opis przyszłych obowiązków.
@@ -27,24 +30,24 @@ Grupa ma charakter edukacyjny i społecznościowy.
   * Oferty różniące się stopniem stanowiska (przykładowo junior/regular/senior) mogą zostać niedopuszczone do publikacji.
   * Oferty publikowane w komentarzach mogą zostać usunięte.
 
-5. Dopuszcza się publikację ogłoszeń o pracę poprzez osoby szukające pracy.
+6. Dopuszcza się publikację ogłoszeń o pracę poprzez osoby szukające pracy.
   * Każde ogłoszenie musi zawierać preferowane stanowiska, możliwe miejsca wykonywania pracy (miasta lub zdalnie), akceptowalne formy umowy i jak najdokładniejszy opis doświadczenia. Np. poprzez zamieszczenia linku do profilu z portalu typu: LinkedIn czy XING.
   * Ogłoszenie może zostać podbite (@up), zamieszczone lub zamieszczone ponownie nie częściej niż 1 raz na 30 dni kalendarzowych. Pierwsze podbicie nie może nastąpić wcześniej niż po upłynięciu 30 dni kalendarzowych.
     Nawet w przypadku usunięcia wcześniejszego materiału przez jego autora.
   * Ogłoszenia nie mogą zawierać dołączonych plików w formie zdjęć lub dokumentów, które zaśmiecają dział "pliki".
 
-6. Grupa jest apolityczna i areligijna.
+7. Grupa jest apolityczna i areligijna.
 
-7. Wrzucane "śmieszne" sytuacje, obrazki, zdjęcia, screeny etc. powinny nieść ze sobą jakąś wartość merytoryczną albo niespotykaną urodę. Większą niż "literówki", przypadkowe "lorem ipsum" czy rozjechane menu. Żeby uatrakcyjnić "śmieszny" wpis można zawrzeć razem z nim jakąś edukującą konkluzję czy przykład narzędzia i jego zastosowania dzięki któremu można by uniknąć danego problemu.
+8. Wrzucane "śmieszne" sytuacje, obrazki, zdjęcia, screeny etc. powinny nieść ze sobą jakąś wartość merytoryczną albo niespotykaną urodę. Większą niż "literówki", przypadkowe "lorem ipsum" czy rozjechane menu. Żeby uatrakcyjnić "śmieszny" wpis można zawrzeć razem z nim jakąś edukującą konkluzję czy przykład narzędzia i jego zastosowania dzięki któremu można by uniknąć danego problemu.
 
-8. Każdy wpis, komentarz, materiał itp. może zostać usunięty przez administratora bez ostrzeżenia. W sytuacji gdy administrator uzna, że usunięcie materiału będzie korzystniejsze dla grupy niż jego pozostawienie.
+9. Każdy wpis, komentarz, materiał itp. może zostać usunięty przez administratora bez ostrzeżenia. W sytuacji gdy administrator uzna, że usunięcie materiału będzie korzystniejsze dla grupy niż jego pozostawienie.
 
-9. Administratorzy nie ponoszą odpowiedzialności za treści publikowane przez użytkowników grupy.
+10. Administratorzy nie ponoszą odpowiedzialności za treści publikowane przez użytkowników grupy.
 
-10. Administratorzy zastrzegają sobie prawo do zmiany regulaminu bez wcześniejszej informacji.
+11. Administratorzy zastrzegają sobie prawo do zmiany regulaminu bez wcześniejszej informacji.
 
-11. Administratorzy zastrzegają sobie prawo do podejmowania działań nieopisanych w regulaminie z poszanowaniem punktu 12 regulaminu.
+12. Administratorzy zastrzegają sobie prawo do podejmowania działań nieopisanych w regulaminie z poszanowaniem punktu 12 regulaminu.
 
-12. W sprawach nieuregulowanych w niniejszym regulaminie, zastosowanie znajdują obowiązujące przepisy prawa polskiego jak też regulamin i zasady obowiązujące na Facebooku
+13. W sprawach nieuregulowanych w niniejszym regulaminie, zastosowanie znajdują obowiązujące przepisy prawa polskiego jak też regulamin i zasady obowiązujące na Facebooku
   * https://www.facebook.com/policies/
   * https://www.facebook.com/communitystandards/
