@@ -10,6 +10,9 @@
 Zamiast tego opisz pełną sytuację i zadaj swoje pytanie, lub pytania od razu na grupie.
 Dzięki takiemu podejściu moze skorzystać cała grupa.
 
+# Nie oprawiaj swojego pytania w niepotrzebne tła czy grafiki
+Każde pytanie jest tak samo ważne. Nie staraj się sztucznie wyróżniać swojego pytania.
+
 # Zakres
 Pytania powinny dotyczyć testowania. W tym przykładowo: narzędzi, technik, konferencji, ludzi itp.
 
