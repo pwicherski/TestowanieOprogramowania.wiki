@@ -38,16 +38,18 @@ Grupa ma charakter edukacyjny i społecznościowy.
 
 7. Grupa jest apolityczna i areligijna.
 
-8. Wrzucane "śmieszne" sytuacje, obrazki, zdjęcia, screeny etc. powinny nieść ze sobą jakąś wartość merytoryczną albo niespotykaną urodę. Większą niż "literówki", przypadkowe "lorem ipsum" czy rozjechane menu. Żeby uatrakcyjnić "śmieszny" wpis można zawrzeć razem z nim jakąś edukującą konkluzję czy przykład narzędzia i jego zastosowania dzięki któremu można by uniknąć danego problemu.
+8. Niedozwolone jest nadmierne upiększanie wpisów i pytań w formie innej niż niezbędna do przekazania treści.
 
-9. Każdy wpis, komentarz, materiał itp. może zostać usunięty przez administratora bez ostrzeżenia. W sytuacji gdy administrator uzna, że usunięcie materiału będzie korzystniejsze dla grupy niż jego pozostawienie.
+9. Wrzucane "śmieszne" sytuacje, obrazki, zdjęcia, screeny etc. powinny nieść ze sobą jakąś wartość merytoryczną albo niespotykaną urodę. Większą niż "literówki", przypadkowe "lorem ipsum" czy rozjechane menu. Żeby uatrakcyjnić "śmieszny" wpis można zawrzeć razem z nim jakąś edukującą konkluzję czy przykład narzędzia i jego zastosowania dzięki któremu można by uniknąć danego problemu.
 
-10. Administratorzy nie ponoszą odpowiedzialności za treści publikowane przez użytkowników grupy.
+10. Każdy wpis, komentarz, materiał itp. może zostać usunięty przez administratora bez ostrzeżenia. W sytuacji gdy administrator uzna, że usunięcie materiału będzie korzystniejsze dla grupy niż jego pozostawienie.
 
-11. Administratorzy zastrzegają sobie prawo do zmiany regulaminu bez wcześniejszej informacji.
+11. Administratorzy nie ponoszą odpowiedzialności za treści publikowane przez użytkowników grupy.
 
-12. Administratorzy zastrzegają sobie prawo do podejmowania działań nieopisanych w regulaminie z poszanowaniem punktu 13 regulaminu.
+12. Administratorzy zastrzegają sobie prawo do zmiany regulaminu bez wcześniejszej informacji.
 
-13. W sprawach nieuregulowanych w niniejszym regulaminie, zastosowanie znajdują obowiązujące przepisy prawa polskiego jak też regulamin i zasady obowiązujące na Facebooku
+13. Administratorzy zastrzegają sobie prawo do podejmowania działań nieopisanych w regulaminie z poszanowaniem punktu 13 regulaminu.
+
+14. W sprawach nieuregulowanych w niniejszym regulaminie, zastosowanie znajdują obowiązujące przepisy prawa polskiego jak też regulamin i zasady obowiązujące na Facebooku
   * https://www.facebook.com/policies/
   * https://www.facebook.com/communitystandards/
