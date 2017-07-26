@@ -13,6 +13,11 @@ Dzięki takiemu podejściu moze skorzystać cała grupa.
 # Nie oprawiaj swojego pytania w niepotrzebne tła czy grafiki
 Każde pytanie jest tak samo ważne. Nie staraj się sztucznie wyróżniać swojego pytania.
 
+# Nie znalazłem odpowiedzi na moje pytanie!
+Nasza grupa jest tylko jedną z wielu społeczności testerskich.
+Oczywiście jako administrator bardzo zachęcam Cię do ponowienia swojego pytania w inny sposób lub uszczegółowienia treści. Jednak zawsze możesz skierować się ze swoim pytaniem do innych społeczności testerskich dostępnych w internecie:
+https://testujemy.mobi/spolecznosci-testerskie/
+
 # Zakres
 Pytania powinny dotyczyć testowania. W tym przykładowo: narzędzi, technik, konferencji, ludzi itp.
 
