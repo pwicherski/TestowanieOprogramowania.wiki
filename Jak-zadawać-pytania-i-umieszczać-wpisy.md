@@ -15,7 +15,9 @@ Każde pytanie jest tak samo ważne. Nie staraj się sztucznie wyróżniać swoj
 
 # Nie znalazłem odpowiedzi na moje pytanie!
 Nasza grupa jest tylko jedną z wielu społeczności testerskich.
-Oczywiście jako administrator bardzo zachęcam Cię do ponowienia swojego pytania w inny sposób lub uszczegółowienia treści. Jednak zawsze możesz skierować się ze swoim pytaniem do innych społeczności testerskich dostępnych w internecie:
+Oczywiście jako administrator bardzo zachęcam Cię do ponowienia swojego pytania w inny sposób lub uszczegółowienia treści.
+
+Jednak zawsze możesz skierować się ze swoim pytaniem do innych społeczności testerskich dostępnych w internecie:
 https://testujemy.mobi/spolecznosci-testerskie/
 
 # Zakres
