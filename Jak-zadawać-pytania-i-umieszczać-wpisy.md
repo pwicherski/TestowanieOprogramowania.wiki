@@ -3,7 +3,7 @@
 - Potem tu: https://goo.gl/acg1hT
 - I na koniec jeszcze tu: https://goo.gl/qXXHvz
 
-# Jak zadawać pytania
+# Jak zadawać pytania - przyjazny poradnik
 [How To Ask Questions The Smart Way](http://www.catb.org/esr/faqs/smart-questions.html)
 
 # Nie zadawaj pytań w stylu "Czy ktoś zna się na technologii X"
