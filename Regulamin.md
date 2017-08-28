@@ -48,7 +48,7 @@ Grupa ma charakter edukacyjny i społecznościowy.
 
 12. Administratorzy zastrzegają sobie prawo do zmiany regulaminu bez wcześniejszej informacji.
 
-13. Administratorzy zastrzegają sobie prawo do podejmowania działań nieopisanych w regulaminie z poszanowaniem punktu 13 regulaminu.
+13. Administratorzy zastrzegają sobie prawo do podejmowania działań nieopisanych w regulaminie z poszanowaniem punktu 14 regulaminu.
 
 14. W sprawach nieuregulowanych w niniejszym regulaminie, zastosowanie znajdują obowiązujące przepisy prawa polskiego jak też regulamin i zasady obowiązujące na Facebooku
   * https://www.facebook.com/policies/
