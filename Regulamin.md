@@ -19,7 +19,7 @@ Grupa ma charakter edukacyjny i społecznościowy.
   * Ogłoszenia muszą być skierowane do testerów.
   * Każde ogłoszenie musi zawierać widełki płacowe. To znaczy dolną i górną granicę płacy za dany okres rozliczeniowy po zatrudnieniu w firmie (wynagrodzenie). Z wyszczególnieniem waluty i formy umowy, której dotyczy podana stawka i informacji czy jest to kwota brutto czy netto przy danej (wyszczególnionej) umowie. Wyjątkiem jest podanie jednej konkretnej stawki.
   * Każde ogłoszenie musi zawierać nazwę stanowiska, miejsce wykonywania pracy (miasto lub zdalnie), akceptowalne formy umowy i wymagania, które musi spełnić kandydat. Jak też przynajmniej ogólny opis przyszłych obowiązków.
-  * Ogłoszenia nie mogą zawierać dołączonych plików w formie zdjęć lub dokumentów, które znajdują się w dziale "pliki" lub innych materiałów zajmujących miejsce w kanale komunikacji wpisów poprzez podgląd. Zalecane jest dołączanie linków podglądu.
+  * Ogłoszenia nie mogą zawierać dołączonych plików, które znajdują się w dziale "pliki" lub innych materiałów zajmujących miejsce w kanale komunikacji wpisów poprzez podgląd - w tym linków do stron z podglądem. Zalecane jest dołączanie linków bez podglądu.
   * Zabronione jest niepotrzebne duplikowanie treści np. poprzez przepisanie do wpisu na grupie tej samej treści, która znajduje się w udostępnianym wpisie z innego Facebook page.
   * W jednym ogłoszeniu (wpisie) może znajdować się wiele ofert pracy. Jednak każda oferta musi spełniać wszystkie wymagania zawarte w tym regulaminie.
   * Ogłoszenie może zostać podbite (@up), zamieszczone lub zamieszczone ponownie nie częściej niż 1 raz na 30 dni kalendarzowych. Pierwsze podbicie nie może nastąpić wcześniej niż po upłynięciu 30 dni kalendarzowych.
