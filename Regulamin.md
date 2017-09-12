@@ -19,14 +19,15 @@ Grupa ma charakter edukacyjny i społecznościowy.
   * Ogłoszenia muszą być skierowane do testerów.
   * Każde ogłoszenie musi zawierać widełki płacowe. To znaczy dolną i górną granicę płacy za dany okres rozliczeniowy po zatrudnieniu w firmie (wynagrodzenie). Z wyszczególnieniem waluty i formy umowy, której dotyczy podana stawka i informacji czy jest to kwota brutto czy netto przy danej (wyszczególnionej) umowie. Wyjątkiem jest podanie jednej konkretnej stawki.
   * Każde ogłoszenie musi zawierać nazwę stanowiska, miejsce wykonywania pracy (miasto lub zdalnie), akceptowalne formy umowy i wymagania, które musi spełnić kandydat. Jak też przynajmniej ogólny opis przyszłych obowiązków.
-  * Ogłoszenia nie mogą zawierać dołączonych plików, które znajdują się w dziale "pliki" lub innych materiałów zajmujących miejsce w kanale komunikacji wpisów poprzez podgląd - w tym linków do stron z podglądem. Zalecane jest dołączanie linków bez podglądu.
+  * Ogłoszenia nie mogą zawierać dołączonych plików, które znajdują się w dziale "pliki" lub innych materiałów zajmujących miejsce w kanale komunikacji wpisów poprzez podgląd
+  * Zamieszczane linki nie mogą być zamieszczane z podglądem. Zarówno treści jak i grafiki.
   * Zabronione jest niepotrzebne duplikowanie treści np. poprzez przepisanie do wpisu na grupie tej samej treści, która znajduje się w udostępnianym wpisie z innego Facebook page.
   * W jednym ogłoszeniu (wpisie) może znajdować się wiele ofert pracy. Jednak każda oferta musi spełniać wszystkie wymagania zawarte w tym regulaminie.
   * Ogłoszenie może zostać podbite (@up), zamieszczone lub zamieszczone ponownie nie częściej niż 1 raz na 30 dni kalendarzowych. Pierwsze podbicie nie może nastąpić wcześniej niż po upłynięciu 30 dni kalendarzowych.
     Nawet w przypadku usunięcia wcześniejszego materiału przez jego autora.
   * Zabronione jest dokonywanie sztucznego podbijania wpisów poprzez odświeżanie dyskusji starszej niż 5 dni kalendarzowych.
   * Opis oferty musi znajdować się w treści wpisu lub na ogólnodostępnej stronie internetowej. Nie może wymagać tworzenia kont, logowania się czy pobierania jakiegokolwiek oprogramowania.
-  * Przy zwiększeniu się liczby ogłoszeń na grupie, ogłoszenia starsze niż 7 dni kalendarzowych mogą mieć wyłączoną możliwość komentowania.
+  * Ogłoszenia starsze niż 7 dni kalendarzowych mogą mieć wyłączoną możliwość komentowania.
   * Oferty różniące się jedynie nic nieznaczącymi detalami mogą zostać niedopuszczone do publikacji.
   * Oferty różniące się stopniem stanowiska (przykładowo junior/regular/senior) mogą zostać niedopuszczone do publikacji.
   * Oferty publikowane w komentarzach mogą zostać usunięte.
