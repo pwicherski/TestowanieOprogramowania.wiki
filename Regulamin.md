@@ -55,3 +55,5 @@ Grupa ma charakter edukacyjny i społecznościowy.
 14. W sprawach nieuregulowanych w niniejszym regulaminie, zastosowanie znajdują obowiązujące przepisy prawa polskiego jak też regulamin i zasady obowiązujące na Facebooku
   * https://www.facebook.com/policies/
   * https://www.facebook.com/communitystandards/
+
+Copyright © 2017 Piotr Wicherski. All rights reserved.
