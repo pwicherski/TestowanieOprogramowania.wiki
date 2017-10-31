@@ -7,6 +7,7 @@ Grupa ma charakter edukacyjny i społecznościowy.
 2. Na grupie panuje zasada szacunku względem wszystkich użytkowników.
 * Wszystkie wpisy, komentarze czy też materiały powinny być zamieszczane z poszanowaniem innych osób.
 * Jakiekolwiek formy braku szacunku w rozumieniu Standardu Społeczności Facebooka i opinii administratorów mogą skutkować usunięciem materiału i zbanowaniem użytkownika.
+* Wyłączenia komentarzy jest zabronione bez zgody administratora.
 
 3. Dopuszcza się wpisy/materiały komercyjne, sprzedażowe i reklamowe jeżeli dotyczą testowania.
   * Ponowne zamieszczanie ogłoszeń/ofert tej samej firmy/osoby, nawet w zmienionej formie może odbywać się nie częściej niż 1 raz na 30 dni kalendarzowych. Nawet w przypadku usunięcia wcześniejszego materiału. Ogłoszenie może zostać podbite (@up), zamieszczone lub zamieszczone ponownie nie częściej niż 1 raz na 30 dni kalendarzowych. Pierwsze podbicie nie może nastąpić wcześniej niż po upłynięciu 30 dni kalendarzowych.
@@ -50,7 +51,7 @@ Grupa ma charakter edukacyjny i społecznościowy.
 
 12. Administratorzy zastrzegają sobie prawo do zmiany regulaminu bez wcześniejszej informacji.
 
-13. Administratorzy zastrzegają sobie prawo do podejmowania działań nieopisanych w regulaminie z poszanowaniem punktu 14 regulaminu.
+13. Administratorzy zastrzegają sobie prawo do podejmowania działań nieopisanych w regulaminie i dopuszczania ustępstw z poszanowaniem punktu 14 regulaminu.
 
 14. W sprawach nieuregulowanych w niniejszym regulaminie, zastosowanie znajdują obowiązujące przepisy prawa polskiego jak też regulamin i zasady obowiązujące na Facebooku
   * https://www.facebook.com/policies/
