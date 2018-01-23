@@ -8,6 +8,7 @@ Grupa ma charakter edukacyjny i społecznościowy.
 * Wszystkie wpisy, komentarze czy też materiały powinny być zamieszczane z poszanowaniem innych osób.
 * Jakiekolwiek formy braku szacunku w rozumieniu Standardu Społeczności Facebooka i opinii administratorów mogą skutkować usunięciem materiału i zbanowaniem użytkownika.
 * Wyłączenia komentarzy jest zabronione bez zgody administratora.
+* Wszystkie wpisy powinny być dyskutowane publicznie na łamach grupy. Zabronione jest publikowanie wpisów, których jedynym celem jest ogłoszenie problemu i chęć przedyskutowania go prywatnie lub za pośrednictwem innych kanałów.
 
 3. Dopuszcza się wpisy/materiały komercyjne, sprzedażowe i reklamowe jeżeli dotyczą testowania.
   * Ponowne zamieszczanie ogłoszeń/ofert tej samej firmy/osoby, nawet w zmienionej formie może odbywać się nie częściej niż 1 raz na 30 dni kalendarzowych. Nawet w przypadku usunięcia wcześniejszego materiału. Ogłoszenie może zostać podbite (@up), zamieszczone lub zamieszczone ponownie nie częściej niż 1 raz na 30 dni kalendarzowych. Pierwsze podbicie nie może nastąpić wcześniej niż po upłynięciu 30 dni kalendarzowych.
