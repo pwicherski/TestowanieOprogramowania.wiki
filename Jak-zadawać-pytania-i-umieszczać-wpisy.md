@@ -1,29 +1,29 @@
-# Zanim zadasz pytanie na grupie
+## Zanim zadasz pytanie na grupie
 - Sprawdź tu: https://goo.gl/YQiLcE
 - Potem tu: https://goo.gl/acg1hT
 - I na koniec jeszcze tu: https://goo.gl/qXXHvz
 
-# Jak zadawać pytania - przyjazny poradnik
+## Jak zadawać pytania - przyjazny poradnik
 [How To Ask Questions The Smart Way](http://www.catb.org/esr/faqs/smart-questions.html)
 
-# Nie zadawaj pytań w stylu "Czy ktoś zna się na technologii X"
+## Nie zadawaj pytań w stylu "Czy ktoś zna się na technologii X"
 Zamiast tego opisz pełną sytuację i zadaj swoje pytanie, lub pytania od razu na grupie.
 Dzięki takiemu podejściu moze skorzystać cała grupa.
 
-# Nie oprawiaj swojego pytania w niepotrzebne tła czy grafiki
+## Nie oprawiaj swojego pytania w niepotrzebne tła czy grafiki
 Każde pytanie jest tak samo ważne. Nie staraj się sztucznie wyróżniać swojego pytania.
 
-# Nie znalazłem odpowiedzi na moje pytanie!
+## Nie znalazłem odpowiedzi na moje pytanie!
 Nasza grupa jest tylko jedną z wielu społeczności testerskich.
 Oczywiście jako administrator bardzo zachęcam Cię do ponowienia swojego pytania w inny sposób lub uszczegółowienia treści.
 
 Jednak zawsze możesz skierować się ze swoim pytaniem do innych społeczności testerskich dostępnych w internecie:
 https://testujemy.mobi/spolecznosci-testerskie/
 
-# Zakres
+## Zakres
 Pytania powinny dotyczyć testowania. W tym przykładowo: narzędzi, technik, konferencji, ludzi itp.
 
-# Kod
+## Kod
 Jeżeli napotkasz problem z którym ma związek napisany przez Ciebie bądź kogoś innego kod, zastosuj się do poniższych instrukcji aby ułatwić grupie rozwiązanie twojego problemu.
 To samo tyczy się wklejania błędów rzucanych na przykład w konsoli.
 
@@ -37,7 +37,7 @@ Do pokazania części kodu polecamy:
 * http://paste.ubuntu.com/
 * https://jsfiddle.net/
 
-# Zdjęcia
+## Zdjęcia
 Zdjęcia łatwiej zamieszczać za pomocą zewnętrznych serwisów takich jak:
 * http://snag.gy/
 * http://pasteboard.co/
