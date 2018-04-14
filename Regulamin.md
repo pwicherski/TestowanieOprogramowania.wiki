@@ -5,7 +5,7 @@ Grupa ma charakter edukacyjny i społecznościowy.
 1. Grupa ma charakter otwarty. Jednak każdy jej członek akceptuje niniejszy regulamin. 
 
 2. Na grupie panuje zasada szacunku względem wszystkich użytkowników.
-  * Wszystkie wpisy, komentarze czy też materiały powinny być zamieszczane z poszanowaniem innych osób.
+    * Wszystkie wpisy, komentarze czy też materiały powinny być zamieszczane z poszanowaniem innych osób.
     * Jakiekolwiek formy braku szacunku w rozumieniu Standardu Społeczności Facebooka i opinii administratorów mogą skutkować usunięciem materiału i zbanowaniem użytkownika.
     * Wyłączenia komentarzy jest zabronione bez zgody administratora.
     * Wszystkie wpisy powinny być dyskutowane publicznie na łamach grupy. Zabronione jest publikowanie wpisów, których jedynym celem jest ogłoszenie problemu i chęć przedyskutowania go prywatnie lub za pośrednictwem innych kanałów.
@@ -24,23 +24,23 @@ Grupa ma charakter edukacyjny i społecznościowy.
     * Każde ogłoszenie musi zawierać nazwę stanowiska, miejsce wykonywania pracy (miasto lub zdalnie), akceptowalne formy umowy i wymagania, które musi spełnić kandydat. Jak też przynajmniej ogólny opis przyszłych obowiązków.
     * Ogłoszenia nie mogą zawierać dołączonych plików, które znajdują się w dziale "pliki" lub innych materiałów zajmujących miejsce w kanale komunikacji wpisów poprzez podgląd
     * Zamieszczane linki nie mogą być zamieszczane z podglądem. Zarówno treści jak i grafiki.
-  * Zabronione jest niepotrzebne duplikowanie treści np. poprzez przepisanie do wpisu na grupie tej samej treści, która znajduje się w udostępnianym wpisie z innego Facebook page.
-  * W jednym ogłoszeniu (wpisie) może znajdować się wiele ofert pracy. Jednak każda oferta musi spełniać wszystkie wymagania zawarte w tym regulaminie.
-  * Ogłoszenie może zostać podbite (@up), zamieszczone lub zamieszczone ponownie nie częściej niż 1 raz na 30 dni kalendarzowych. Pierwsze podbicie nie może nastąpić wcześniej niż po upłynięciu 30 dni kalendarzowych.
+    * Zabronione jest niepotrzebne duplikowanie treści np. poprzez przepisanie do wpisu na grupie tej samej treści, która znajduje się w udostępnianym wpisie z innego Facebook page.
+    * W jednym ogłoszeniu (wpisie) może znajdować się wiele ofert pracy. Jednak każda oferta musi spełniać wszystkie wymagania zawarte w tym regulaminie.
+    * Ogłoszenie może zostać podbite (@up), zamieszczone lub zamieszczone ponownie nie częściej niż 1 raz na 30 dni kalendarzowych. Pierwsze podbicie nie może nastąpić wcześniej niż po upłynięciu 30 dni kalendarzowych.
     Nawet w przypadku usunięcia wcześniejszego materiału przez jego autora.
-  * Zabronione jest dokonywanie sztucznego podbijania wpisów poprzez odświeżanie dyskusji starszej niż 5 dni kalendarzowych.
+    * Zabronione jest dokonywanie sztucznego podbijania wpisów poprzez odświeżanie dyskusji starszej niż 5 dni kalendarzowych.
   * Opis oferty musi znajdować się w treści wpisu lub na ogólnodostępnej stronie internetowej. Nie może wymagać tworzenia kont, logowania się czy pobierania jakiegokolwiek oprogramowania.
-  * Ogłoszenia starsze niż 7 dni kalendarzowych mogą mieć wyłączoną możliwość komentowania.
-  * Oferty różniące się jedynie nic nieznaczącymi detalami mogą zostać niedopuszczone do publikacji.
-  * Oferty różniące się stopniem stanowiska (przykładowo junior/regular/senior) mogą zostać niedopuszczone do publikacji.
-  * Oferty publikowane w komentarzach mogą zostać usunięte.
-  * Oferty niezawierające, któregokolwiek ze wspomnianych elementów mogą zostać niedopuszczone do opublikowania na grupie. 
+    * Ogłoszenia starsze niż 7 dni kalendarzowych mogą mieć wyłączoną możliwość komentowania.
+    * Oferty różniące się jedynie nic nieznaczącymi detalami mogą zostać niedopuszczone do publikacji.
+    * Oferty różniące się stopniem stanowiska (przykładowo junior/regular/senior) mogą zostać niedopuszczone do publikacji.
+    * Oferty publikowane w komentarzach mogą zostać usunięte.
+    * Oferty niezawierające, któregokolwiek ze wspomnianych elementów mogą zostać niedopuszczone do opublikowania na grupie. 
 
 6. Dopuszcza się publikację ogłoszeń o pracę poprzez osoby szukające pracy.
-  * Każde ogłoszenie musi zawierać preferowane stanowiska, możliwe miejsca wykonywania pracy (miasta lub zdalnie), akceptowalne formy umowy i jak najdokładniejszy opis doświadczenia. Np. poprzez zamieszczenia linku do profilu z portalu typu: LinkedIn czy XING.
-  * Ogłoszenie może zostać podbite (@up), zamieszczone lub zamieszczone ponownie nie częściej niż 1 raz na 30 dni kalendarzowych. Pierwsze podbicie nie może nastąpić wcześniej niż po upłynięciu 30 dni kalendarzowych.
+    * Każde ogłoszenie musi zawierać preferowane stanowiska, możliwe miejsca wykonywania pracy (miasta lub zdalnie), akceptowalne formy umowy i jak najdokładniejszy opis doświadczenia. Np. poprzez zamieszczenia linku do profilu z portalu typu: LinkedIn czy XING.
+    * Ogłoszenie może zostać podbite (@up), zamieszczone lub zamieszczone ponownie nie częściej niż 1 raz na 30 dni kalendarzowych. Pierwsze podbicie nie może nastąpić wcześniej niż po upłynięciu 30 dni kalendarzowych.
     Nawet w przypadku usunięcia wcześniejszego materiału przez jego autora.
-  * Ogłoszenia nie mogą zawierać dołączonych plików w formie zdjęć lub dokumentów, które zaśmiecają dział "pliki".
+    * Ogłoszenia nie mogą zawierać dołączonych plików w formie zdjęć lub dokumentów, które zaśmiecają dział "pliki".
 
 7. Grupa jest apolityczna i areligijna.
 
@@ -57,7 +57,7 @@ Grupa ma charakter edukacyjny i społecznościowy.
 13. Administratorzy zastrzegają sobie prawo do podejmowania działań nieopisanych w regulaminie i dopuszczania ustępstw z poszanowaniem punktu 14 regulaminu.
 
 14. W sprawach nieuregulowanych w niniejszym regulaminie, zastosowanie znajdują obowiązujące przepisy prawa polskiego jak też regulamin i zasady obowiązujące na Facebooku
-  * https://www.facebook.com/policies/
-  * https://www.facebook.com/communitystandards/
+    * https://www.facebook.com/policies/
+    * https://www.facebook.com/communitystandards/
 
 Copyright © 2018 Piotr Wicherski. All rights reserved.
