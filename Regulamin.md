@@ -5,25 +5,25 @@ Grupa ma charakter edukacyjny i społecznościowy.
 1. Grupa ma charakter otwarty. Jednak każdy jej członek akceptuje niniejszy regulamin. 
 
 2. Na grupie panuje zasada szacunku względem wszystkich użytkowników.
-* Wszystkie wpisy, komentarze czy też materiały powinny być zamieszczane z poszanowaniem innych osób.
-* Jakiekolwiek formy braku szacunku w rozumieniu Standardu Społeczności Facebooka i opinii administratorów mogą skutkować usunięciem materiału i zbanowaniem użytkownika.
-* Wyłączenia komentarzy jest zabronione bez zgody administratora.
-* Wszystkie wpisy powinny być dyskutowane publicznie na łamach grupy. Zabronione jest publikowanie wpisów, których jedynym celem jest ogłoszenie problemu i chęć przedyskutowania go prywatnie lub za pośrednictwem innych kanałów.
+    * Wszystkie wpisy, komentarze czy też materiały powinny być zamieszczane z poszanowaniem innych osób.
+    * Jakiekolwiek formy braku szacunku w rozumieniu Standardu Społeczności Facebooka i opinii administratorów mogą skutkować usunięciem materiału i zbanowaniem użytkownika.
+    * Wyłączenia komentarzy jest zabronione bez zgody administratora.
+    * Wszystkie wpisy powinny być dyskutowane publicznie na łamach grupy. Zabronione jest publikowanie wpisów, których jedynym celem jest ogłoszenie problemu i chęć przedyskutowania go prywatnie lub za pośrednictwem innych kanałów.
 
 3. Dopuszcza się wpisy/materiały komercyjne, sprzedażowe i reklamowe jeżeli dotyczą testowania.
-  * Ponowne zamieszczanie ogłoszeń/ofert tej samej firmy/osoby, nawet w zmienionej formie może odbywać się nie częściej niż 1 raz na 30 dni kalendarzowych. Nawet w przypadku usunięcia wcześniejszego materiału. Ogłoszenie może zostać podbite (@up), zamieszczone lub zamieszczone ponownie nie częściej niż 1 raz na 30 dni kalendarzowych. Pierwsze podbicie nie może nastąpić wcześniej niż po upłynięciu 30 dni kalendarzowych.
-  * Szkolenia/Warsztaty jak też wszelkie materiały oferowane na sprzedaż powinny zawierać cenę netto lub brutto, zakres i lokalizację.
+    * Ponowne zamieszczanie ogłoszeń/ofert tej samej firmy/osoby, nawet w zmienionej formie może odbywać się nie częściej niż 1 raz na 30 dni kalendarzowych. Nawet w przypadku usunięcia wcześniejszego materiału. Ogłoszenie może zostać podbite (@up), zamieszczone lub zamieszczone ponownie nie częściej niż 1 raz na 30 dni kalendarzowych. Pierwsze podbicie nie może nastąpić wcześniej niż po upłynięciu 30 dni kalendarzowych.
+    * Szkolenia/Warsztaty jak też wszelkie materiały oferowane na sprzedaż powinny zawierać cenę netto lub brutto, zakres i lokalizację.
 
 4. Dopuszcza się publikowanie ankiet związanych z testowaniem.
-  * Wyniki ankiety muszą zostać opublikowane na grupie nie później niż 6 miesięcy od opublikowania ankiety.
+    * Wyniki ankiety muszą zostać opublikowane na grupie nie później niż 6 miesięcy od opublikowania ankiety.
 
 5. Dopuszcza się publikację ogłoszeń o pracę.
-  * Ogłoszenia muszą być skierowane do testerów.
-  * Każde ogłoszenie powinno zawierać widełki płacowe. To znaczy dolną i górną granicę płacy za dany okres rozliczeniowy po zatrudnieniu w firmie (wynagrodzenie). Z wyszczególnieniem waluty i formy umowy, której dotyczy podana stawka i informacji czy jest to kwota brutto czy netto przy danej (wyszczególnionej) umowie. Widełki są sugerowane, akceptowalne jest podanie maksymalnej kwoty.
-  * Osoba publikująca ofertę pracy bierze na siebie odpowiedzialność za poprawność danej kwoty.
-  * Każde ogłoszenie musi zawierać nazwę stanowiska, miejsce wykonywania pracy (miasto lub zdalnie), akceptowalne formy umowy i wymagania, które musi spełnić kandydat. Jak też przynajmniej ogólny opis przyszłych obowiązków.
-  * Ogłoszenia nie mogą zawierać dołączonych plików, które znajdują się w dziale "pliki" lub innych materiałów zajmujących miejsce w kanale komunikacji wpisów poprzez podgląd
-  * Zamieszczane linki nie mogą być zamieszczane z podglądem. Zarówno treści jak i grafiki.
+    * Ogłoszenia muszą być skierowane do testerów.
+    * Każde ogłoszenie powinno zawierać widełki płacowe. To znaczy dolną i górną granicę płacy za dany okres rozliczeniowy po zatrudnieniu w firmie (wynagrodzenie). Z wyszczególnieniem waluty i formy umowy, której dotyczy podana stawka i informacji czy jest to kwota brutto czy netto przy danej (wyszczególnionej) umowie. Widełki są sugerowane, akceptowalne jest podanie maksymalnej kwoty.
+    * Osoba publikująca ofertę pracy bierze na siebie odpowiedzialność za poprawność danej kwoty.
+    * Każde ogłoszenie musi zawierać nazwę stanowiska, miejsce wykonywania pracy (miasto lub zdalnie), akceptowalne formy umowy i wymagania, które musi spełnić kandydat. Jak też przynajmniej ogólny opis przyszłych obowiązków.
+    * Ogłoszenia nie mogą zawierać dołączonych plików, które znajdują się w dziale "pliki" lub innych materiałów zajmujących miejsce w kanale komunikacji wpisów poprzez podgląd
+    * Zamieszczane linki nie mogą być zamieszczane z podglądem. Zarówno treści jak i grafiki.
   * Zabronione jest niepotrzebne duplikowanie treści np. poprzez przepisanie do wpisu na grupie tej samej treści, która znajduje się w udostępnianym wpisie z innego Facebook page.
   * W jednym ogłoszeniu (wpisie) może znajdować się wiele ofert pracy. Jednak każda oferta musi spełniać wszystkie wymagania zawarte w tym regulaminie.
   * Ogłoszenie może zostać podbite (@up), zamieszczone lub zamieszczone ponownie nie częściej niż 1 raz na 30 dni kalendarzowych. Pierwsze podbicie nie może nastąpić wcześniej niż po upłynięciu 30 dni kalendarzowych.
