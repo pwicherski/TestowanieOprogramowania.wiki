@@ -20,7 +20,7 @@ Grupa ma charakter edukacyjny i społecznościowy.
 5. Dopuszcza się publikację ogłoszeń o pracę.
     * Ogłoszenia muszą być skierowane do testerów.
     * Każde ogłoszenie powinno zawierać widełki płacowe. To znaczy dolną i górną granicę płacy za dany okres rozliczeniowy po zatrudnieniu w firmie (wynagrodzenie). Z wyszczególnieniem waluty i formy umowy, której dotyczy podana stawka i informacji czy jest to kwota brutto czy netto przy danej (wyszczególnionej) umowie. Widełki są sugerowane, akceptowalne jest podanie maksymalnej kwoty.
-    * Osoba publikująca ofertę pracy bierze na siebie odpowiedzialność za poprawność danej kwoty.
+    * Każde ogłoszenei musi zawierać formę kontaktu inną niż poprzez wiadomość prywatną na facebooku.
     * Każde ogłoszenie musi zawierać nazwę stanowiska, miejsce wykonywania pracy (miasto lub zdalnie), akceptowalne formy umowy i wymagania, które musi spełnić kandydat. Jak też przynajmniej ogólny opis przyszłych obowiązków.
     * Ogłoszenia nie mogą zawierać dołączonych plików, które znajdują się w dziale "pliki" lub innych materiałów zajmujących miejsce w kanale komunikacji wpisów poprzez podgląd
     * Zamieszczane linki nie mogą być zamieszczane z podglądem. Zarówno treści jak i grafiki.
