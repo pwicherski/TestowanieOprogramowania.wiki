@@ -7,7 +7,7 @@ Grupa ma charakter edukacyjny i społecznościowy.
 2. Na grupie panuje zasada szacunku względem wszystkich użytkowników.
     * Wszystkie wpisy, komentarze czy też materiały powinny być zamieszczane z poszanowaniem innych osób.
     * Jakiekolwiek formy braku szacunku w rozumieniu Standardu Społeczności Facebooka i opinii administratorów mogą skutkować usunięciem materiału i zbanowaniem użytkownika.
-    * Wyłączenia komentarzy jest zabronione bez zgody administratora.
+    * Wyłączanie komentarzy jest zabronione bez zgody administratora.
     * Wszystkie wpisy powinny być dyskutowane publicznie na łamach grupy. Zabronione jest publikowanie wpisów, których jedynym celem jest ogłoszenie problemu i chęć przedyskutowania go prywatnie lub za pośrednictwem innych kanałów.
 
 3. Dopuszcza się wpisy/materiały komercyjne, sprzedażowe i reklamowe jeżeli dotyczą testowania.
@@ -38,6 +38,7 @@ Grupa ma charakter edukacyjny i społecznościowy.
 
 6. Dopuszcza się publikację ogłoszeń o pracę poprzez osoby szukające pracy.
     * Każde ogłoszenie musi zawierać preferowane stanowiska, możliwe miejsca wykonywania pracy (miasta lub zdalnie), akceptowalne formy umowy i jak najdokładniejszy opis doświadczenia. Np. poprzez zamieszczenia linku do profilu z portalu typu: LinkedIn czy XING.
+    * Każde ogłoszenie musi zawierać formę kontaktu inną niż poprzez wiadomość prywatną na facebooku.
     * Ogłoszenie może zostać podbite (@up), zamieszczone lub zamieszczone ponownie nie częściej niż 1 raz na 30 dni kalendarzowych. Pierwsze podbicie nie może nastąpić wcześniej niż po upłynięciu 30 dni kalendarzowych.
     Nawet w przypadku usunięcia wcześniejszego materiału przez jego autora.
     * Ogłoszenia nie mogą zawierać dołączonych plików w formie zdjęć lub dokumentów, które zaśmiecają dział "pliki".
