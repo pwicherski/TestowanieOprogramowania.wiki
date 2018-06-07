@@ -1,5 +1,6 @@
 ## Poprawne ogłoszenia o pracę:
-- Minimalne wymagania ogłoszenia 
+- Minimalne wymagania ogłoszenia
+
 https://gist.github.com/pwicherski/16d5d80058dad5db34f24f8ba55d9bec
 
 - Przykład ogłoszenia spełniającego minimalne wymagania
