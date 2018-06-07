@@ -7,4 +7,4 @@ Repozytorium grupy [https://www.facebook.com/groups/TestowanieOprogramowania/](h
 
 ![Testowanie Oprogramowania](http://i.imgur.com/eAWRLqv.png)
 
-Copyright © 2017 Piotr Wicherski. All rights reserved.
+Copyright © 2018 Piotr Wicherski. All rights reserved.
