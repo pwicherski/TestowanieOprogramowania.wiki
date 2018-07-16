@@ -36,6 +36,7 @@ Grupa ma charakter edukacyjny i społecznościowy.
     * Oferty różniące się stopniem stanowiska (przykładowo junior/regular/senior) mogą zostać niedopuszczone do publikacji.
     * Oferty publikowane w komentarzach mogą zostać usunięte.
     * Oferty niezawierające, któregokolwiek ze wspomnianych elementów mogą zostać niedopuszczone do opublikowania na grupie. 
+    * Oferty na staż mogą zostać wyłączone z wymagań.
 
 6. Dopuszcza się publikację ogłoszeń o pracę poprzez osoby szukające pracy.
     * Każde ogłoszenie musi zawierać preferowane stanowiska, możliwe miejsca wykonywania pracy (miasta lub zdalnie), akceptowalne formy umowy i jak najdokładniejszy opis doświadczenia. Np. poprzez zamieszczenia linku do profilu z portalu typu: LinkedIn czy XING.
