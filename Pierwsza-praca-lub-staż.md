@@ -9,6 +9,7 @@ Dedykowany wpis: [https://www.facebook.com/groups/TestowanieOprogramowania/perma
    * Preferowaną formę kontaktu.
 
 * Przykład poprawnego ogłoszenia:
+
 ![Testowanie Oprogramowania](https://testujemy.mobi/wp-content/uploads/2018/07/TOFB-capture.png)
 
 > Dla zachowania przejrzystości tylko komentarze z ogłoszeniami powinny znajdować się w poziomie 1, wszelkie inne komentarze w poziomie 2. 
