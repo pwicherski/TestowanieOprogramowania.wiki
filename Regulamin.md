@@ -19,6 +19,7 @@ Grupa ma charakter edukacyjny i społecznościowy.
     * Wyniki ankiety muszą zostać opublikowane na grupie nie później niż 6 miesięcy od opublikowania ankiety.
 
 5. Dopuszcza się publikację ogłoszeń o pracę.
+    * [Opisy i przykłady poprawnych ogłoszeń o pracę.](https://github.com/pwicherski/TestowanieOprogramowania/wiki/Og%C5%82oszenia-o-prac%C4%99)
     * Ogłoszenia muszą być skierowane do testerów.
     * Każde ogłoszenie powinno zawierać widełki płacowe. To znaczy dolną i górną granicę płacy za dany okres rozliczeniowy po zatrudnieniu w firmie (wynagrodzenie). Z wyszczególnieniem waluty i formy umowy, której dotyczy podana stawka i informacji czy jest to kwota brutto czy netto przy danej (wyszczególnionej) umowie. Akceptowalne jest podanie jednej kwoty w momencie gdy wynagrodzenie jest stałe i nie podlega negocjacji.
     * Każde ogłoszenie musi zawierać formę kontaktu inną niż poprzez wiadomość prywatną na facebooku.
@@ -39,6 +40,7 @@ Grupa ma charakter edukacyjny i społecznościowy.
     * Oferty na staż mogą zostać wyłączone z wymagań.
 
 6. Dopuszcza się publikację ogłoszeń o pracę poprzez osoby szukające pracy.
+    * W przypadku ogłoszeń osób szukających swojej pierwszej pracy lub stażu wymagania znajdują się [tutaj](http://bit.ly/PierwszaPracaStaz).
     * Każde ogłoszenie musi zawierać preferowane stanowiska, możliwe miejsca wykonywania pracy (miasta lub zdalnie), akceptowalne formy umowy i jak najdokładniejszy opis doświadczenia. Np. poprzez zamieszczenia linku do profilu z portalu typu: LinkedIn czy XING.
     * Każde ogłoszenie musi zawierać formę kontaktu inną niż poprzez wiadomość prywatną na facebooku.
     * Ogłoszenie może zostać podbite (@up), zamieszczone lub zamieszczone ponownie nie częściej niż 1 raz na 30 dni kalendarzowych. Pierwsze podbicie nie może nastąpić wcześniej niż po upłynięciu 30 dni kalendarzowych.
