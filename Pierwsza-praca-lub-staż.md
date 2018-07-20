@@ -4,7 +4,7 @@ Dedykowany wpis: [https://www.facebook.com/groups/TestowanieOprogramowania/perma
 
 * Ogłoszenia w poszukiwaniu swojej pierwszej pracy lub stażu muszą zostać zamieszczone w dedykowanym wpisie jako komentarz.
 * Każde ogłoszenie musi zawierać co najmniej:
-   * Informację czy szukamy stażu czy pierwszej pracy. Dopuszczalne są też obie opcje na raz.
+   * Informację czy szukamy stażu, czy pierwszej pracy. Dopuszczalne są też obie opcje naraz.
    * Preferowane lokalizacje.
    * Opis umiejętności.
    * Preferowaną formę kontaktu.
