@@ -1,7 +1,6 @@
 ## Zanim zadasz pytanie na grupie
-- Sprawdź tu: https://goo.gl/YQiLcE
-- Potem tu: https://goo.gl/acg1hT
-- I na koniec jeszcze tu: https://goo.gl/qXXHvz
+- Najpierw tutaj: http://bit.ly/NaStart
+- Potem tutaj: http://bit.ly/TematyTO
 
 ## Jak zadawać pytania - przyjazny poradnik
 [How To Ask Questions The Smart Way](http://www.catb.org/esr/faqs/smart-questions.html)
