@@ -1,4 +1,4 @@
-* Materiały: https://github.com/pwicherski/TestowanieOprogramowania
-* Adres grupy: https://goo.gl/FgbMUl
-* Regulamin: https://goo.gl/xSLC1U
-* Jak zadawać pytania i umieszczać wpisy: https://goo.gl/f9WQjy
+* Materiały: https://pwicherski.gitbook.io/testowanie-oprogramowania/
+* Adres grupy: http://bit.ly/GrupaTO
+* Regulamin: http://bit.ly/RegulaminTO
+* Jak zadawać pytania i umieszczać wpisy: http://bit.ly/JakZadacPytanie
