@@ -18,6 +18,7 @@ Grupa ma charakter edukacyjny i społecznościowy.
 
 4. Dopuszcza się publikowanie ankiet związanych z testowaniem.
     * Wyniki ankiety muszą zostać opublikowane na grupie nie później niż 6 miesięcy od opublikowania ankiety.
+    * Przy publikacji ankiet musi zostać sprecyzowane czy ankieta będzie dostępna za darmo, jeśli nie to musi zostać podany zakres cenowy.
 
 5. Dopuszcza się publikację ogłoszeń o pracę.
     * [Opisy i przykłady poprawnych ogłoszeń o pracę.](https://github.com/pwicherski/TestowanieOprogramowania/wiki/Og%C5%82oszenia-o-prac%C4%99)
