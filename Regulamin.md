@@ -67,4 +67,4 @@ Grupa ma charakter edukacyjny i społecznościowy.
     * https://www.facebook.com/policies/
     * https://www.facebook.com/communitystandards/
 
-Copyright © 2018 [Piotr Wicherski](https://testujemy.mobi). All rights reserved.
+Copyright © 2018 [Piotr Wicherski](https://www.linkedin.com/in/pwicherski/). All rights reserved.
