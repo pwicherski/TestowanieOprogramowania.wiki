@@ -10,6 +10,7 @@ Grupa ma charakter edukacyjny i społecznościowy.
     * Wyłączanie komentarzy jest zabronione bez zgody administratora.
     * Sztuczne podbijanie wpisów jest zabronione (@up, pinezki itp). Zainteresowanie tematem może być okazane przez wykonanie reakcji na wpisie lub przez pozostawienie merytorycznego komentarza.
     * Wszystkie wpisy powinny być dyskutowane publicznie na łamach grupy. Zabronione jest publikowanie wpisów, których jedynym celem jest ogłoszenie problemu i chęć przedyskutowania go prywatnie lub za pośrednictwem innych kanałów.
+    * Reklamowanie materiałów, które nie odpowiadają na zadane we wpisie pytanie jest zabronione.
 
 3. Dopuszcza się wpisy/materiały komercyjne, sprzedażowe i reklamowe jeżeli dotyczą testowania.
     * Ponowne zamieszczanie ogłoszeń/ofert tej samej firmy/osoby, nawet w zmienionej formie może odbywać się nie częściej niż 1 raz na 30 dni kalendarzowych. Nawet w przypadku usunięcia wcześniejszego materiału. Ogłoszenie może zostać podbite (@up), zamieszczone lub zamieszczone ponownie nie częściej niż 1 raz na 30 dni kalendarzowych. Pierwsze podbicie nie może nastąpić wcześniej niż po upłynięciu 30 dni kalendarzowych.
