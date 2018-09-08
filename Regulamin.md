@@ -8,6 +8,7 @@ Grupa ma charakter edukacyjny i społecznościowy.
     * Wszystkie wpisy, komentarze czy też materiały powinny być zamieszczane z poszanowaniem innych osób.
     * Jakiekolwiek formy braku szacunku w rozumieniu Standardu Społeczności Facebooka i opinii administratorów mogą skutkować usunięciem materiału i zbanowaniem użytkownika.
     * Wyłączanie komentarzy jest zabronione bez zgody administratora.
+    * Sztuczne podbijanie wpisów jest zabronione (@up, pinezki itp). Zainteresowanie tematem może być okazane przez wykonanie reakcji na wpisie lub przez pozostawienie merytorycznego komentarza.
     * Wszystkie wpisy powinny być dyskutowane publicznie na łamach grupy. Zabronione jest publikowanie wpisów, których jedynym celem jest ogłoszenie problemu i chęć przedyskutowania go prywatnie lub za pośrednictwem innych kanałów.
 
 3. Dopuszcza się wpisy/materiały komercyjne, sprzedażowe i reklamowe jeżeli dotyczą testowania.
