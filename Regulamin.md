@@ -26,9 +26,9 @@ Grupa ma charakter edukacyjny i społecznościowy.
     * [Opisy i przykłady poprawnych ogłoszeń o pracę.](https://github.com/pwicherski/TestowanieOprogramowania/wiki/Og%C5%82oszenia-o-prac%C4%99)
     * Ogłoszenia muszą być skierowane do testerów.
     * Każde ogłoszenie musi zawierać widełki płacowe. To znaczy dolną i górną granicę płacy za dany okres rozliczeniowy po zatrudnieniu w firmie (wynagrodzenie). Z wyszczególnieniem waluty i formy umowy, której dotyczy podana stawka i informacji czy jest to kwota brutto czy netto przy danej (wyszczególnionej) umowie. Akceptowalne jest podanie jednej kwoty w momencie gdy wynagrodzenie jest stałe i nie podlega negocjacji.
+    * Ogłoszenia nie mogą zawierać dołączonych plików, które znajdują się w dziale "pliki" lub innych materiałów zajmujących miejsce w kanale komunikacji wpisów poprzez podgląd. Dotyczy to także załączania obrazów
     * Każde ogłoszenie musi zawierać formę kontaktu inną niż poprzez wiadomość prywatną na facebooku.
     * Każde ogłoszenie musi zawierać nazwę stanowiska, miejsce wykonywania pracy (miasto lub zdalnie), akceptowalne formy umowy i wymagania, które musi spełnić kandydat. Jak też przynajmniej ogólny opis przyszłych obowiązków.
-    * Ogłoszenia nie mogą zawierać dołączonych plików, które znajdują się w dziale "pliki" lub innych materiałów zajmujących miejsce w kanale komunikacji wpisów poprzez podgląd. Dotyczy to także załączania obrazów.
     * Zamieszczane linki nie mogą być zamieszczane z podglądem. Zarówno treści jak i grafiki.
     * Zabronione jest niepotrzebne duplikowanie treści np. poprzez przepisanie do wpisu na grupie tej samej treści, która znajduje się w udostępnianym wpisie z innego Facebook page.
     * W jednym ogłoszeniu (wpisie) może znajdować się wiele ofert pracy. Jednak każda oferta musi spełniać wszystkie wymagania zawarte w tym regulaminie.
