@@ -29,7 +29,7 @@ Grupa ma charakter edukacyjny i społecznościowy.
     * Ogłoszenia nie mogą zawierać dołączonych plików, które znajdują się w dziale "pliki" lub innych materiałów zajmujących miejsce w kanale komunikacji wpisów poprzez podgląd. Dotyczy to także załączania obrazów
     * Każde ogłoszenie musi zawierać formę kontaktu inną niż poprzez wiadomość prywatną na facebooku.
     * Każde ogłoszenie musi zawierać nazwę stanowiska, miejsce wykonywania pracy (miasto lub zdalnie), akceptowalne formy umowy i wymagania, które musi spełnić kandydat. Jak też przynajmniej ogólny opis przyszłych obowiązków.
-    * Zamieszczane linki nie mogą być zamieszczane z podglądem. Zarówno treści jak i grafiki.
+    * Zamieszczane linki mogą być zamieszczane z podglądem. Zarówno treści jak i grafiki.
     * Zabronione jest niepotrzebne duplikowanie treści np. poprzez przepisanie do wpisu na grupie tej samej treści, która znajduje się w udostępnianym wpisie z innego Facebook page.
     * W jednym ogłoszeniu (wpisie) może znajdować się wiele ofert pracy. Jednak każda oferta musi spełniać wszystkie wymagania zawarte w tym regulaminie.
     * Ogłoszenie może zostać podbite (@up), zamieszczone lub zamieszczone ponownie nie częściej niż 1 raz na 30 dni kalendarzowych. Pierwsze podbicie nie może nastąpić wcześniej niż po upłynięciu 30 dni kalendarzowych.
