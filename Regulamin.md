@@ -35,7 +35,7 @@ Grupa ma charakter edukacyjny i społecznościowy.
     * Ogłoszenie może zostać podbite (@up), zamieszczone lub zamieszczone ponownie nie częściej niż 1 raz na 30 dni kalendarzowych. Pierwsze podbicie nie może nastąpić wcześniej niż po upłynięciu 30 dni kalendarzowych.
     Nawet w przypadku usunięcia wcześniejszego materiału przez jego autora.
     * Zabronione jest dokonywanie sztucznego podbijania wpisów poprzez odświeżanie dyskusji starszej niż 5 dni kalendarzowych.
-  * Opis oferty musi znajdować się w treści wpisu lub na ogólnodostępnej stronie internetowej. Nie może wymagać tworzenia kont, logowania się czy pobierania jakiegokolwiek oprogramowania.
+    * Opis oferty musi znajdować się w treści wpisu lub na ogólnodostępnej stronie internetowej. Nie może wymagać tworzenia kont, logowania się czy pobierania jakiegokolwiek oprogramowania.
     * Ogłoszenia starsze niż 7 dni kalendarzowych mogą mieć wyłączoną możliwość komentowania.
     * Oferty różniące się jedynie nic nieznaczącymi detalami mogą zostać niedopuszczone do publikacji.
     * Oferty różniące się stopniem stanowiska (przykładowo junior/regular/senior) mogą zostać niedopuszczone do publikacji.
