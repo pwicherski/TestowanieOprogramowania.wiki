@@ -59,6 +59,8 @@ Grupa ma charakter edukacyjny i społecznościowy.
 
 10. Każdy wpis, komentarz, materiał itp. może zostać usunięty przez administratora bez ostrzeżenia. W sytuacji gdy administrator uzna, że usunięcie materiału będzie korzystniejsze dla grupy niż jego pozostawienie.
 
+    * Odejście z grupy jest traktowane jako zaprzestanie akceptowania regulaminu. Wszelkie wpisy i komenatrze danego użytkownika mogą zostać w takiej sytuacji usunięte. Sytuacja jest identyczna w przypadku wyrzucenia użytkownika z grupy i ukrycia przez użytkownika profilu dla kogokolwiek z administracji.
+
 11. Administratorzy nie ponoszą odpowiedzialności za treści publikowane przez użytkowników grupy.
 
 12. Administratorzy zastrzegają sobie prawo do zmiany regulaminu bez wcześniejszej informacji.
