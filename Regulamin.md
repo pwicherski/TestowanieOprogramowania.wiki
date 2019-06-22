@@ -1,4 +1,4 @@
-# Regulamin grupy
+# Regulamin grupy [Testowanie Oprogramowania](https://www.facebook.com/groups/TestowanieOprogramowania/).
 
 Grupa ma charakter edukacyjny i społecznościowy. 
 
@@ -72,4 +72,4 @@ Grupa ma charakter edukacyjny i społecznościowy.
     * https://www.facebook.com/policies/
     * https://www.facebook.com/communitystandards/
 
-Copyright © 2018 [Piotr Wicherski](https://www.linkedin.com/in/pwicherski/). All rights reserved.
+Copyright © 2019 [Piotr Wicherski](https://www.linkedin.com/in/pwicherski/). All rights reserved.
