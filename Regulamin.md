@@ -23,7 +23,7 @@ Grupa ma charakter edukacyjny i społecznościowy.
     * Wyniki ankiety muszą zostać opublikowane na grupie nie później niż 6 miesięcy od opublikowania ankiety.
     * Przy publikacji ankiet musi zostać sprecyzowane czy ankieta będzie dostępna za darmo, jeśli nie to musi zostać podany zakres cenowy.
 
-5. Dopuszcza się publikację ogłoszeń o pracę.
+5. Dopuszcza się publikację ogłoszeń o pracę lub oferty zleceń.
     * [Opisy i przykłady poprawnych ogłoszeń o pracę.](https://github.com/pwicherski/TestowanieOprogramowania/wiki/Og%C5%82oszenia-o-prac%C4%99)
     * Ogłoszenia muszą być skierowane do testerów.
     * Każde ogłoszenie musi zawierać widełki płacowe. To znaczy dolną i górną granicę płacy za dany okres rozliczeniowy po zatrudnieniu w firmie (wynagrodzenie). Z wyszczególnieniem waluty i formy umowy, której dotyczy podana stawka i informacji czy jest to kwota brutto czy netto przy danej (wyszczególnionej) umowie. Akceptowalne jest podanie jednej kwoty w momencie gdy wynagrodzenie jest stałe i nie podlega negocjacji.
@@ -43,6 +43,7 @@ Grupa ma charakter edukacyjny i społecznościowy.
     * Oferty publikowane w komentarzach mogą zostać usunięte.
     * Oferty niezawierające, któregokolwiek ze wspomnianych elementów mogą zostać niedopuszczone do opublikowania na grupie. 
     * Oferty na staż mogą zostać wyłączone z wymagań.
+    * Oferty zleceń powinny zawierać maksymalny budżet lub informację o tym, że zleceniodawca nie wie jak wycenić projekt. W przypadku braku informacji o budżecie komunikacja powinna odbywać się w komentarzach, nie w wiadomościach prywatnych.
 
 6. Dopuszcza się publikację ogłoszeń o pracę poprzez osoby szukające pracy.
     * W przypadku ogłoszeń osób szukających swojej pierwszej pracy lub stażu wymagania znajdują się [tutaj](http://bit.ly/PierwszaPracaStaz).
