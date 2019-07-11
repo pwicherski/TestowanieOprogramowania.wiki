@@ -2,7 +2,7 @@
 
 Grupa ma charakter edukacyjny i społecznościowy. 
 
-1. Grupa ma charakter otwarty. Jednak każdy jej członek akceptuje niniejszy regulamin. 
+1. Grupa ma charakter otwarty, każdy jej członek akceptuje niniejszy regulamin. 
 
 2. Na grupie panuje zasada szacunku względem wszystkich użytkowników.
     * Wszystkie wpisy, komentarze czy też materiały powinny być zamieszczane z poszanowaniem innych osób.
