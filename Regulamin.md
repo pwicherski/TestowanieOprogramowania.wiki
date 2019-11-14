@@ -18,6 +18,7 @@ Grupa ma charakter edukacyjny i społecznościowy.
     * Szkolenia/Warsztaty jak też wszelkie materiały oferowane na sprzedaż powinny zawierać cenę netto lub brutto, zakres, lokalizację.
     * Szkolenia i warsztaty powinny zawierać informacje o wszystkich prowadzących.
     * Wpisy nie mogą zawierać dołączonych plików, które znajdują się w dziale "pliki" lub innych materiałów zajmujących miejsce w kanale komunikacji wpisów poprzez podgląd. Dotyczy to także załączania obrazów.
+    * Przy publikacji jakiejkolwiek formy reklamy czy promocji autor jest zobowiązany do udzielania odpowiedzi w komentarzach. Zabronione jest odsyłanie do rozmowy w wiadomościach prywatnych czy poprzez inny kanał komunikacji.
 
 4. Dopuszcza się publikowanie ankiet związanych z testowaniem.
     * Wyniki ankiety muszą zostać opublikowane na grupie nie później niż 6 miesięcy od opublikowania ankiety.
@@ -61,7 +62,7 @@ Grupa ma charakter edukacyjny i społecznościowy.
 
 10. Każdy wpis, komentarz, materiał itp. może zostać usunięty przez administratora bez ostrzeżenia. W sytuacji gdy administrator uzna, że usunięcie materiału będzie korzystniejsze dla grupy niż jego pozostawienie.
 
-    * Odejście z grupy jest traktowane jako zaprzestanie akceptowania regulaminu. Wszelkie wpisy i komenatrze danego użytkownika mogą zostać w takiej sytuacji usunięte. Sytuacja jest identyczna w przypadku wyrzucenia użytkownika z grupy i ukrycia przez użytkownika profilu dla kogokolwiek z administracji.
+    * Odejście z grupy jest traktowane jako zaprzestanie akceptowania regulaminu. Wszelkie wpisy i komentarze danego użytkownika mogą zostać w takiej sytuacji usunięte. Sytuacja jest identyczna w przypadku wyrzucenia użytkownika z grupy i ukrycia przez użytkownika profilu dla kogokolwiek z administracji.
 
 11. Administratorzy nie ponoszą odpowiedzialności za treści publikowane przez użytkowników grupy.
 
