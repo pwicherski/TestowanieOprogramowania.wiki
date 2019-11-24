@@ -25,26 +25,9 @@ Grupa ma charakter edukacyjny i społecznościowy.
     * Przy publikacji ankiet musi zostać sprecyzowane czy ankieta będzie dostępna za darmo, jeśli nie to musi zostać podany zakres cenowy.
 
 5. Dopuszcza się publikację ogłoszeń o pracę lub oferty zleceń.
-    * [Opisy i przykłady poprawnych ogłoszeń o pracę.](https://github.com/pwicherski/TestowanieOprogramowania/wiki/Og%C5%82oszenia-o-prac%C4%99)
-    * Ogłoszenia muszą być skierowane do testerów.
-    * Każde ogłoszenie musi zawierać widełki płacowe. To znaczy dolną i górną granicę płacy za dany okres rozliczeniowy po zatrudnieniu w firmie (wynagrodzenie). Z wyszczególnieniem waluty i formy umowy, której dotyczy podana stawka i informacji czy jest to kwota brutto czy netto przy danej (wyszczególnionej) umowie. Akceptowalne jest podanie jednej kwoty w momencie gdy wynagrodzenie jest stałe i nie podlega negocjacji.
-    * Ogłoszenia nie mogą zawierać dołączonych plików, które znajdują się w dziale "pliki" lub innych materiałów zajmujących miejsce w kanale komunikacji wpisów poprzez podgląd. Dotyczy to także załączania obrazów
-    * Każde ogłoszenie musi zawierać formę kontaktu inną niż poprzez wiadomość prywatną na facebooku.
-    * Każde ogłoszenie musi zawierać nazwę stanowiska, miejsce wykonywania pracy (miasto lub zdalnie), akceptowalne formy umowy i wymagania, które musi spełnić kandydat. Jak też przynajmniej ogólny opis przyszłych obowiązków.
-    * Zamieszczane linki mogą być zamieszczane z podglądem. Zarówno treści jak i grafiki.
-    * Zabronione jest niepotrzebne duplikowanie treści np. poprzez przepisanie do wpisu na grupie tej samej treści, która znajduje się w udostępnianym wpisie z innego Facebook page.
-    * W jednym ogłoszeniu (wpisie) może znajdować się wiele ofert pracy. Jednak każda oferta musi spełniać wszystkie wymagania zawarte w tym regulaminie.
-    * Ogłoszenie może zostać podbite (@up), zamieszczone lub zamieszczone ponownie nie częściej niż 1 raz na 30 dni kalendarzowych. Pierwsze podbicie nie może nastąpić wcześniej niż po upłynięciu 30 dni kalendarzowych.
-    Nawet w przypadku usunięcia wcześniejszego materiału przez jego autora.
-    * Zabronione jest dokonywanie sztucznego podbijania wpisów poprzez odświeżanie dyskusji starszej niż 5 dni kalendarzowych.
-    * Opis oferty musi znajdować się w treści wpisu lub na ogólnodostępnej stronie internetowej. Nie może wymagać tworzenia kont, logowania się czy pobierania jakiegokolwiek oprogramowania.
-    * Ogłoszenia starsze niż 7 dni kalendarzowych mogą mieć wyłączoną możliwość komentowania.
-    * Oferty różniące się jedynie nic nieznaczącymi detalami mogą zostać niedopuszczone do publikacji.
-    * Oferty różniące się stopniem stanowiska (przykładowo junior/regular/senior) mogą zostać niedopuszczone do publikacji.
-    * Oferty publikowane w komentarzach mogą zostać usunięte.
-    * Oferty niezawierające, któregokolwiek ze wspomnianych elementów mogą zostać niedopuszczone do opublikowania na grupie. 
-    * Oferty na staż mogą zostać wyłączone z wymagań.
-    * Oferty zleceń powinny zawierać maksymalny budżet lub informację o tym, że zleceniodawca nie wie jak wycenić projekt. W przypadku braku informacji o budżecie komunikacja powinna odbywać się w komentarzach, nie w wiadomościach prywatnych.
+    * Wszystkie ogłoszenia muszą być zamieszczone poprzez formularz Google Forms: https://forms.gle/mtzYNiysQJ3viYC5A
+    * Jedno ogłoszenie będzie widoczne w pliku Google Forms przez 30 dni.
+    * Zabronione jest duplikowanie ogłoszeń.
 
 6. Dopuszcza się publikację ogłoszeń o pracę poprzez osoby szukające pracy.
     * W przypadku ogłoszeń osób szukających swojej pierwszej pracy lub stażu wymagania znajdują się [tutaj](http://bit.ly/PierwszaPracaStaz).
