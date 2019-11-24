@@ -28,6 +28,7 @@ Grupa ma charakter edukacyjny i społecznościowy.
     * Wszystkie ogłoszenia muszą być zamieszczone poprzez formularz Google Forms: https://forms.gle/mtzYNiysQJ3viYC5A
     * Jedno ogłoszenie będzie widoczne w pliku Google Forms przez 30 dni.
     * Zabronione jest duplikowanie ogłoszeń.
+    * Dodatkowe informacje: https://github.com/pwicherski/TestowanieOprogramowania/wiki/Og%C5%82oszenia-o-prac%C4%99
 
 6. Dopuszcza się publikację ogłoszeń o pracę poprzez osoby szukające pracy.
     * W przypadku ogłoszeń osób szukających swojej pierwszej pracy lub stażu wymagania znajdują się [tutaj](http://bit.ly/PierwszaPracaStaz).
