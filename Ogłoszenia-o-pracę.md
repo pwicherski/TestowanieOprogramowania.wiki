@@ -6,7 +6,7 @@ http://bit.ly/TO-Job-Offer
 
 * Zabronione jest zamieszczanie ogłoszenia o tej samej treści częściej niż raz na 30 dni.
 
-* Nie częściej niż raz na 7 dni na grupie Testowanie Oprogramowania zostanie opublikowany link do listy ogłoszeń.
+* Nie częściej niż raz na kalendarzowy tydzień na grupie Testowanie Oprogramowania zostanie opublikowany link do listy ogłoszeń.
 https://sites.google.com/view/testowanieoprogramowaniaoferty/
 
 * Dokładna treść regulaminu:
