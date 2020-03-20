@@ -1,5 +1,6 @@
 ## Zanim zadasz pytanie na grupie
 - Najpierw tutaj: http://bit.ly/NaStart
+- Teraz tutaj: http://bit.ly/TO-FAQ
 - Potem tutaj: http://bit.ly/TematyTO
 
 ## Jak zadawać pytania - przyjazny poradnik
