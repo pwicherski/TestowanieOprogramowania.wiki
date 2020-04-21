@@ -8,7 +8,7 @@ Grupa ma charakter edukacyjny i społecznościowy.
     * Wszystkie wpisy, komentarze czy też materiały powinny być zamieszczane z poszanowaniem innych osób.
     * Jakiekolwiek formy braku szacunku w rozumieniu Standardu Społeczności Facebooka i opinii administratorów mogą skutkować usunięciem materiału i zbanowaniem użytkownika.
     * Wyłączanie komentarzy jest zabronione bez zgody administratora.
-    * Sztuczne podbijanie wpisów jest zabronione (@up, pinezki, taktyczne komentarz itp). Zainteresowanie tematem może być okazane przez wykonanie reakcji (polub itd) na wpisie, przez pozostawienie merytorycznego komentarza. Można też włączyć notyfikację dla danego wpisu.
+    * Sztuczne podbijanie wpisów jest zabronione (@up, pinezki, taktyczne komentarze itp). Zainteresowanie tematem może być okazane przez wykonanie reakcji (polub itd) na wpisie, przez pozostawienie merytorycznego komentarza. Można też włączyć notyfikację dla danego wpisu.
     * Wszystkie wpisy powinny być dyskutowane publicznie na łamach grupy. Zabronione jest publikowanie wpisów, których jedynym celem jest ogłoszenie problemu i chęć przedyskutowania go prywatnie lub za pośrednictwem innych kanałów.
     * Reklamowanie materiałów, które nie odpowiadają na zadane we wpisie pytanie jest zabronione.
     * Zabronione jest niepotrzebne duplikowanie treści np. poprzez przepisanie do wpisu na grupie tej samej treści, która znajduje się w udostępnianym wpisie z innego Facebook page.
