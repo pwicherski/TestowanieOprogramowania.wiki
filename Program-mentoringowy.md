@@ -1,3 +1,9 @@
+Program mentoringowy grupy Testowanie oprogramowania:
+https://www.facebook.com/groups/TestowanieOprogramowania/
+
+Program mentoringowy dostępny pod adresem:
+https://www.facebook.com/groups/TestowanieOprogramowania/mentorship_application/
+
 # Jak działa program:
 Po zarejestrowaniu się zostanie Ci dopasowany partner i co tydzień będziesz otrzymywać pomocne tematy na rozpoczęcie konwersacji, co pomoże lepiej się poznać. Od Ciebie zależy, ile czasu chcesz spędzać wspólnie i nad jakimi celami chcesz pracować.
 
