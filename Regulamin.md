@@ -13,7 +13,7 @@ Grupa ma charakter edukacyjny i społecznościowy.
     * Reklamowanie materiałów, które nie odpowiadają na zadane we wpisie pytanie jest zabronione.
     * Zabronione jest niepotrzebne duplikowanie treści np. poprzez przepisanie do wpisu na grupie tej samej treści, która znajduje się w udostępnianym wpisie z innego Facebook page.
 
-3. Dopuszcza się wpisy/materiały komercyjne, sprzedażowe i reklamowe jeżeli dotyczą testowania.
+3. Dopuszcza się wpisy/materiały komercyjne, sprzedażowe i reklamowe jeżeli dotyczą testowania jak na przykład promocja wpisu na blogu.
     * Ponowne zamieszczanie ogłoszeń/ofert tej samej firmy/osoby, nawet w zmienionej formie może odbywać się nie częściej niż 1 raz na 30 dni kalendarzowych. Nawet w przypadku usunięcia wcześniejszego materiału. Ogłoszenie może zostać podbite (@up), zamieszczone lub zamieszczone ponownie nie częściej niż 1 raz na 30 dni kalendarzowych. Pierwsze podbicie nie może nastąpić wcześniej niż po upłynięciu 30 dni kalendarzowych.
     * Szkolenia/Warsztaty jak też wszelkie materiały oferowane na sprzedaż powinny zawierać cenę netto lub brutto, zakres, lokalizację.
     * Szkolenia i warsztaty powinny zawierać informacje o wszystkich prowadzących.
