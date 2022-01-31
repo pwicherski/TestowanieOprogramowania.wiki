@@ -1,7 +1,7 @@
 ## Zanim zadasz pytanie na grupie
 - Najpierw tutaj: http://bit.ly/NaStart
 - Teraz tutaj: http://bit.ly/TO-FAQ
-- Potem tutaj: http://bit.ly/TematyTO
+- Potem tutaj: https://bit.ly/TematyGrupaTO
 
 ## Jak zadawać pytania - przyjazny poradnik
 - [Jak mądrze zadawać pytania](http://rtfm.killfile.pl)
