@@ -7,9 +7,11 @@
 - [Jak mądrze zadawać pytania](http://rtfm.killfile.pl)
 - [How To Ask Questions The Smart Way](http://www.catb.org/esr/faqs/smart-questions.html)
 
-## Nie zadawaj pytań w stylu "Czy ktoś zna się na technologii X"
+## Nie zadawaj pytań w stylu "Czy ktoś zna się na technologii X" lub "Czy jest tu jakiś automatyk z Javą?"
 Zamiast tego opisz pełną sytuację i zadaj swoje pytanie, lub pytania od razu na grupie.
 Dzięki takiemu podejściu moze skorzystać cała grupa.
+Więcej:
+https://dontasktoask.com/
 
 ## Nie oprawiaj swojego pytania w niepotrzebne tła czy grafiki
 Każde pytanie jest tak samo ważne. Nie staraj się sztucznie wyróżniać swojego pytania.
