@@ -52,13 +52,20 @@ Grupa ma charakter edukacyjny i społecznościowy.
 
     * Po usunięciu materiału przez administratora użytkownik otrzyma notyfikację od platofmry Facebook z powodem odrzucenia, notyfikacja pojawi się na tym koncie, które zamieszczało wpis lub komentarz, w treści notyfikacji zamieszczony zostanie powód odrzucenia lub usunięcia materiału. Powód jest też widoczny do podglądu na życzenie u administratora przez 30 dni. Po tym okresie Facebook usuwa automatycznie feedback wysłany do użytkownika i nie jest możliwe jego przywrócenie czy też sprawdzenie danych historycznych przez administratora.
 
-11. Administratorzy nie ponoszą odpowiedzialności za treści publikowane przez użytkowników grupy.
+11. Podregulamin Community Chats:
 
-12. Administratorzy zastrzegają sobie prawo do zmiany regulaminu bez wcześniejszej informacji.
+    * Temat rozmów powinien być bezpośrednio powiązany z tematyką danego chatu.
+    * Zabronione jest reklamowanie usług czy kursów.
+    * Zabronione jest publikowanie ofert pracy.
+    * Zabronione jest publikowanie informacji o poszukiwaniu pracy.
 
-13. Administratorzy zastrzegają sobie prawo do podejmowania działań nieopisanych w regulaminie i dopuszczania ustępstw z poszanowaniem punktu 14 regulaminu.
+12. Administratorzy nie ponoszą odpowiedzialności za treści publikowane przez użytkowników grupy.
 
-14. W sprawach nieuregulowanych w niniejszym regulaminie, zastosowanie znajdują obowiązujące przepisy prawa polskiego jak też regulamin i zasady obowiązujące na Facebooku
+13. Administratorzy zastrzegają sobie prawo do zmiany regulaminu bez wcześniejszej informacji.
+
+14. Administratorzy zastrzegają sobie prawo do podejmowania działań nieopisanych w regulaminie i dopuszczania ustępstw z poszanowaniem punktu 14 regulaminu.
+
+15. W sprawach nieuregulowanych w niniejszym regulaminie, zastosowanie znajdują obowiązujące przepisy prawa polskiego jak też regulamin i zasady obowiązujące na Facebooku
     * https://www.facebook.com/policies/
     * https://www.facebook.com/communitystandards/
 
