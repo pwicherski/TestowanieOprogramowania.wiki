@@ -1,7 +1,9 @@
+[PROGRAM MENTORINGU ZOSTAŁ AKTUALNIE WYŁĄCZONY PRZEZ PLATFORMĘ FACEBOOK]
+
 Program mentoringowy grupy Testowanie oprogramowania:
 https://www.facebook.com/groups/TestowanieOprogramowania/
 
-Program mentoringowy dostępny pod adresem:
+Program mentoringowy był dostępny pod adresem:
 https://www.facebook.com/groups/TestowanieOprogramowania/mentorship_application/
 
 # Jak działa program:
